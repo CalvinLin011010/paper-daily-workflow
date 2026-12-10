@@ -1,0 +1,6 @@
+# Generated local caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db

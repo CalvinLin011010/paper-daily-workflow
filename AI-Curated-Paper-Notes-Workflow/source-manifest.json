@@ -1,0 +1,65 @@
+{
+  "snapshotDate": "2026-12-06",
+  "sourceRootLabel": "paper-daily",
+  "kind": "local-workflow-reference-snapshot",
+  "modifiedFromSource": true,
+  "files": [
+    {
+      "sourceRelativePath": ".agents/skills/zotero-data-fetcher/SKILL.md",
+      "snapshotRelativePath": "sources/paper-daily/.agents/skills/zotero-data-fetcher/SKILL.md",
+      "sha256": "136729912a1468d9f243f6cce50113edbcb45ab0f6baac4de55718536e837970",
+      "bytes": 6851,
+      "modifiedFromSource": true
+    },
+    {
+      "sourceRelativePath": ".agents/skills/zotero-data-fetcher/scripts/sync_zotero_mineru.py",
+      "snapshotRelativePath": "sources/paper-daily/.agents/skills/zotero-data-fetcher/scripts/sync_zotero_mineru.py",
+      "sha256": "64f96d00ee94e105dc0298f398ab415b09208ed24dcb7b7973ac95a44565de1f",
+      "bytes": 25873,
+      "modifiedFromSource": true
+    },
+    {
+      "sourceRelativePath": ".agents/skills/zotero-data-fetcher/scripts/run_zotero_direct_read.py",
+      "snapshotRelativePath": "sources/paper-daily/.agents/skills/zotero-data-fetcher/scripts/run_zotero_direct_read.py",
+      "sha256": "aaa91d17ede7fd59ea293c2414c7e4bb897a5cc9c09817cf4281ffa1ffbd0215",
+      "bytes": 5841,
+      "modifiedFromSource": true
+    },
+    {
+      "sourceRelativePath": ".agents/skills/zotero-analytical-writer/SKILL.md",
+      "snapshotRelativePath": "sources/paper-daily/.agents/skills/zotero-analytical-writer/SKILL.md",
+      "sha256": "c98a6692092bcf316c5b82147a5490d621f740421458dd792502a61c51238a2b",
+      "bytes": 7655,
+      "modifiedFromSource": false
+    },
+    {
+      "sourceRelativePath": ".agents/skills/zotero-analytical-writer/scripts/run_writer_handoff.py",
+      "snapshotRelativePath": "sources/paper-daily/.agents/skills/zotero-analytical-writer/scripts/run_writer_handoff.py",
+      "sha256": "dadba4d08ff82f49e77b3f62108bc8c4175413d36968fefa7b5a2c7affd973fa",
+      "bytes": 8041,
+      "modifiedFromSource": false
+    },
+    {
+      "sourceRelativePath": ".agents/skills/zotero-collection-manager/SKILL.md",
+      "snapshotRelativePath": "sources/paper-daily/.agents/skills/zotero-collection-manager/SKILL.md",
+      "sha256": "d29125cf8dfa065e7513caad8f38a5433be195da6edc583af5c92a35e05a054d",
+      "bytes": 4752,
+      "modifiedFromSource": true
+    },
+    {
+      "sourceRelativePath": ".agents/mcp/mineru_mcp_server.py",
+      "snapshotRelativePath": "sources/paper-daily/.agents/mcp/mineru_mcp_server.py",
+      "sha256": "49008020d7b9fedfd1c815b4653b0620bf69ed7907357460f8e1a6c3f0b7b8d1",
+      "bytes": 12819,
+      "modifiedFromSource": false
+    },
+    {
+      "sourceRelativePath": "11-模板/论文精读模板.md",
+      "snapshotRelativePath": "sources/paper-daily/11-模板/论文精读模板.md",
+      "sha256": "e07545cd9faa3ec659fd515bd0fb39a5ee79e19700c4bcf512fb4fc35cdb41e8",
+      "bytes": 3429,
+      "modifiedFromSource": false
+    }
+  ],
+  "lastVerifiedDate": "2026-12-10"
+}

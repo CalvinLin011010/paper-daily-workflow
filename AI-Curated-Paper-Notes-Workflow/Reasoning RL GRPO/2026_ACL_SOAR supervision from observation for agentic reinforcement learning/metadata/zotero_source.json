@@ -1,0 +1,43 @@
+{
+  "kind": "paper-daily/zotero-mineru-sync",
+  "syncedAt": "2026-09-20T23:52:35",
+  "identifier": "SGRCBBZP",
+  "zoteroDir": "C:\\Users\\Calvin\\Zotero",
+  "parentItemKey": "38MKIWGA",
+  "attachmentKey": "SGRCBBZP",
+  "attachmentId": 7309,
+  "storageDir": "C:\\Users\\Calvin\\Zotero\\storage\\SGRCBBZP",
+  "mineruCacheDir": "C:\\Users\\Calvin\\Zotero\\llm-for-zotero-mineru\\7309",
+  "paperDir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ACL_SOAR supervision from observation for agentic reinforcement learning",
+  "metadataDir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ACL_SOAR supervision from observation for agentic reinforcement learning\\metadata",
+  "pdfPath": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ACL_SOAR supervision from observation for agentic reinforcement learning\\Li 等 - 2026 - SOAR supervision from observation for agentic reinforcement learning.pdf",
+  "title": "SOAR: supervision from observation for agentic reinforcement learning",
+  "year": "2026",
+  "venue": "ACL 2026",
+  "venueShort": "ACL",
+  "doi": "10.18653/v1/2026.acl-long.1624",
+  "authors": [
+    "Meng Li",
+    "Lei Li",
+    "Xiting Wang",
+    "Yi Yuan",
+    "Zheng Wei",
+    "Brucebian",
+    "Zang Li",
+    "Maria Liakata",
+    "Viviane P. Moreira",
+    "Jiajun Zhang",
+    "David Jurgens"
+  ],
+  "zoteroCollections": [
+    "3.4 方向：LLM -> 3.4.1 Agentic RL -> Agentic RL"
+  ],
+  "primaryCategory": "Agentic RL",
+  "classificationPolicy": "physical folder uses one primary category; multi-collection Zotero paths are stored as metadata/tags",
+  "mineru": {
+    "mineru_dir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ACL_SOAR supervision from observation for agentic reinforcement learning\\metadata\\mineru",
+    "full_md": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ACL_SOAR supervision from observation for agentic reinforcement learning\\metadata\\mineru\\full.md",
+    "image_count": 45
+  },
+  "cleanup": []
+}

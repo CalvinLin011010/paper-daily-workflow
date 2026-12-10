@@ -1,0 +1,4 @@
+# Local workflow outputs can contain absolute paths or imported paper artifacts.
+runtime/
+__pycache__/
+*.py[cod]

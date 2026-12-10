@@ -1,0 +1,45 @@
+{
+  "kind": "paper-daily/zotero-mineru-sync",
+  "syncedAt": "2026-07-23T23:55:12",
+  "identifier": "NEGH7VBV",
+  "zoteroDir": "C:\\Users\\Calvin\\Zotero",
+  "parentItemKey": "537VFDKZ",
+  "attachmentKey": "NEGH7VBV",
+  "attachmentId": 6583,
+  "storageDir": "C:\\Users\\Calvin\\Zotero\\storage\\NEGH7VBV",
+  "mineruCacheDir": "C:\\Users\\Calvin\\Zotero\\llm-for-zotero-mineru\\6583",
+  "paperDir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2025_arXiv_SimpleTIR end-to-end reinforcement learning for multi-turn tool-integrated reasoning",
+  "metadataDir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2025_arXiv_SimpleTIR end-to-end reinforcement learning for multi-turn tool-integrated reasoning\\metadata",
+  "pdfPath": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2025_arXiv_SimpleTIR end-to-end reinforcement learning for multi-turn tool-integrated reasoning\\Xue 等 - 2025 - SimpleTIR end-to-end reinforcement learning for multi-turn tool-integrated reasoning.pdf",
+  "title": "SimpleTIR: end-to-end reinforcement learning for multi-turn tool-integrated reasoning",
+  "year": "2025",
+  "venue": "arXiv",
+  "venueShort": "arXiv",
+  "doi": "10.48550/arXiv.2509.02479",
+  "authors": [
+    "Zhenghai Xue",
+    "Longtao Zheng",
+    "Qian Liu",
+    "Yingru Li",
+    "Xiaosen Zheng",
+    "Zejun Ma",
+    "Bo An"
+  ],
+  "zoteroCollections": [
+    "3.4 方向：LLM -> 3.4.1 Agentic RL -> Agentic RL"
+  ],
+  "primaryCategory": "Agentic RL",
+  "classificationPolicy": "physical folder uses one primary category; multi-collection Zotero paths are stored as metadata/tags",
+  "mineru": {
+    "mineru_dir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2025_arXiv_SimpleTIR end-to-end reinforcement learning for multi-turn tool-integrated reasoning\\metadata\\mineru",
+    "full_md": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2025_arXiv_SimpleTIR end-to-end reinforcement learning for multi-turn tool-integrated reasoning\\metadata\\mineru\\full.md",
+    "image_count": 33
+  },
+  "cleanup": [
+    {
+      "path": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2025_unknown-venue_SimpleTIR end-to-end reinforcement learning for multi-turn tool-integrated reasoning",
+      "status": "deleted",
+      "reason": "same Zotero item and only generated fetcher artifacts"
+    }
+  ]
+}
